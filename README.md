@@ -1,6 +1,6 @@
 # Desearch SERP Rank Checker Example
 
-Made by Desearch | https://desearch.ai
+Made by Desearch | [https://desearch.ai](https://www.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-serp-rank-checker-example)
 
 A small Python command-line tool that takes a list of keywords and one domain, calls the Desearch API web search endpoint (`GET https://api.desearch.ai/web`) for each keyword, removes duplicate URLs and reports the best rank your domain got in the results. A later run can be diffed against an earlier one. Output is a CSV, JSON and a short text table. Python standard library only.
 
@@ -21,7 +21,7 @@ Latest live run: 2026-10-17, see [samples/live-run-2026-10-17.md](samples/live-r
 ## Requirements
 
 - Python 3.9 or newer.
-- A Desearch API key from [console.desearch.ai](https://console.desearch.ai).
+- A Desearch API key from [console.desearch.ai](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-desearch-serp-rank-checker-example).
 
 ## Install
 
@@ -101,7 +101,7 @@ Seen in our own runs, with dates:
 
 ## No-code option
 
-The Desearch MCP server offers the same web search as its `web-search` tool (MCP docs checked 2026-10-16), so you can ask an agent in your editor for the results of one keyword without this script.
+To look up a keyword in your editor, ask your agent to call the Desearch MCP tool `search-api` with the keyword as `query`. It uses `POST /search`, so results may differ from this script's `GET /web` results.
 
 ## License
 
